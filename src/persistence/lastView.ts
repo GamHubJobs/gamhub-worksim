@@ -27,6 +27,7 @@ export const ViewSchema = z.object({
     'ai',
     'projects',
     'jobs',
+    'gamhub',
   ]),
   /** For 'tool': which professional tool (e.g. "books"). */
   tool: z.string().optional(),

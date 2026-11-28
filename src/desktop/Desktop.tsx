@@ -200,6 +200,9 @@ const ProjectsApp = lazy(() =>
 const JobsApp = lazy(() =>
   import('../apps/jobs/JobsApp').then((m) => ({ default: m.JobsApp })),
 )
+const GamhubApp = lazy(() =>
+  import('../apps/gamhub/GamhubApp').then((m) => ({ default: m.GamhubApp })),
+)
 const CasesApp = lazy(() =>
   import('../apps/cases/CasesApp').then((m) => ({ default: m.CasesApp })),
 )
@@ -227,6 +230,7 @@ const APPS: Array<{ id: Exclude<View['app'], 'office'>; label: string; icon: Ico
     { id: 'readiness', label: 'Readiness', icon: 'check' },
     { id: 'portfolio', label: 'Portfolio', icon: 'portfolio' },
     { id: 'jobs', label: 'Real Jobs', icon: 'target' },
+    { id: 'gamhub', label: 'GamHub Jobs', icon: 'briefcase' },
   ]
 
 /** Tile colours for the desktop icons and Start, one per app. */
@@ -245,6 +249,7 @@ const APP_COLORS: Record<string, string> = {
   readiness: '#107c10',
   portfolio: '#744da9',
   jobs: '#0f766e',
+  gamhub: '#0f1b2d',
 }
 const TOOL_COLOR = '#2d6a8f'
 
@@ -669,7 +674,8 @@ export function Desktop({
         app.id === 'career' ||
         app.id === 'readiness' ||
         app.id === 'portfolio' ||
-        app.id === 'jobs',
+        app.id === 'jobs' ||
+        app.id === 'gamhub',
     ).map((app) => ({
       key: app.id as string,
       label: app.label,
@@ -1421,6 +1427,8 @@ export function Desktop({
             onRecord={(event) => void act((p) => recordAiUse(p, event))}
           />
         )
+      case 'gamhub':
+        return <GamhubApp profile={profile} />
       case 'jobs':
         return (
           <JobsApp
@@ -1546,7 +1554,8 @@ export function Desktop({
           app.key !== 'career' &&
           app.key !== 'readiness' &&
           app.key !== 'portfolio' &&
-          app.key !== 'jobs',
+          app.key !== 'jobs' &&
+          app.key !== 'gamhub',
       )
       .map((app) => ({
         id: app.key,
@@ -1557,7 +1566,9 @@ export function Desktop({
         onOpen: () => launch(app.view),
       })),
     ...launchables
-      .filter((app) => ['career', 'readiness', 'portfolio', 'jobs'].includes(app.key))
+      .filter((app) =>
+        ['career', 'readiness', 'portfolio', 'jobs', 'gamhub'].includes(app.key),
+      )
       .map((app) => ({
         id: app.key,
         label: app.label,

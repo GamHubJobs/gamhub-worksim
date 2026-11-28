@@ -63,6 +63,8 @@ Do not lengthen the waits to make such a run pass.
 
 - [Architecture overview](docs/ARCHITECTURE.md)
 - [Cases: a guide for players](docs/CASES_GUIDE.md)
+- [GamHub Jobs in WorkSim](docs/GAMHUB_JOBS.md): job board, employer and talent
+  portals, CVs and cover letters
 - [Your career: record, achievements, desk and readiness](docs/CAREER_GUIDE.md)
 - [Accessibility](docs/ACCESSIBILITY.md)
 - [Installing WorkSim and using it offline](docs/INSTALL_AND_OFFLINE.md)

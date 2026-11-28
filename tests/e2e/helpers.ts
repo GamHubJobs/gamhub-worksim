@@ -84,6 +84,7 @@ export async function openApp(
     | 'Readiness'
     | 'Portfolio'
     | 'Real Jobs'
+    | 'GamHub Jobs'
     | 'Cases'
     | 'Help Desk'
     | 'WorkSim AI',

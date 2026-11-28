@@ -190,6 +190,44 @@ and S7 (social life in person, at work and in the neighbourhood).
 - [x] Story 6–10 The other five careers
 - [x] Story 11 Presentation and polish
 
+**GamHub Jobs** (from GamHub Jobs v94): [docs/GAMHUB_JOBS.md](docs/GAMHUB_JOBS.md).
+
+---
+
+## 2026-11-28 · GamHub Jobs in WorkSim
+
+**What:**
+
+- A new app on the work computer, **GamHub Jobs**: Job Search, Companies, the
+  Talent Board, the Employer Portal, My Profile, the CV Builder and Cover Letters,
+  as in GamHub Jobs v94.
+- The player's companies, jobs, talent profile, CVs and letters are saved records
+  (a new document kind, `recruit`): created, edited, published, unpublished and
+  deleted, with autosave and backups.
+- GamHub Jobs' own listings (20 jobs, their companies, 6 sample talent profiles)
+  are shown read-only.
+- International from the start: every country, its divisions and calling code;
+  any currency, never converted; who may apply from where; documents in five
+  languages, three date styles, A4 or US Letter.
+- Free: v94's paid plans and "share to unlock" gate are not reproduced.
+
+**Decisions (with the owner):** records live on this computer in WorkSim's own
+save, not on a server (no accounts, no shared board, no multiplayer); v94's
+listings are shown read-only, with no contact details for talent.
+
+**Found in v94:** 17 of its 20 jobs name companies missing from its company list,
+so v94 shows them with no company name. Here 11 are named from their adverts.
+
+**Tests:**
+
+- Unit: 31 tests, records to PDFs, including the brief's international checks.
+- Browser: the whole journey, from company to job to board, a reload, a profile,
+  a CV and a cover letter, both downloaded as PDFs, then unpublishing and deleting.
+
+**Limits:** no shared board or accounts; the app's own words are in English; the
+downloaded PDF's fonts cover Western European letters only (printing keeps all);
+v94's Career Guide, Interview Prep and tour are not included.
+
 ---
 
 ## 2026-11-28 · WorkSim AI from inside each professional tool
