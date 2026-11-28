@@ -15,6 +15,7 @@ import { SocStateSchema } from '../tools/soc/schema'
 import { ItopsStateSchema } from '../tools/itops/schema'
 import { NetworkStateSchema } from '../tools/network/schema'
 import { EngineeringWorkSchema } from '../engineering/state'
+import { RecruitContentSchema } from '../recruit/schema'
 import { isId } from '../lib/ids'
 
 // ---------------------------------------------------------------------------
@@ -714,6 +715,15 @@ export const ToolDocumentSchema = DocumentBaseSchema.extend({
   content: ToolContentSchema,
 })
 
+// GamHub Jobs (companies, jobs, talent profiles, CVs, cover letters)
+// ---------------------------------------------------------------------------
+
+/** A GamHub Jobs record kept on this computer (see `src/recruit`). */
+export const RecruitDocumentSchema = DocumentBaseSchema.extend({
+  kind: z.literal('recruit'),
+  content: RecruitContentSchema,
+})
+
 /**
  * Any saved document. New apps (Docs, Slides, ...) are added here as new
  * `kind`s, and they automatically share autosave, versions and backups.
@@ -725,6 +735,7 @@ export const DocumentSchema = z.discriminatedUnion('kind', [
   TicketsDocumentSchema,
   CodeDocumentSchema,
   ToolDocumentSchema,
+  RecruitDocumentSchema,
 ])
 
 /**
@@ -739,6 +750,7 @@ export const DOCUMENT_FORMAT_VERSIONS = {
   tickets: 1,
   code: 1,
   tool: 1,
+  recruit: 1,
 } as const satisfies Record<z.infer<typeof DocumentSchema>['kind'], number>
 
 /** Why a version snapshot was taken. */

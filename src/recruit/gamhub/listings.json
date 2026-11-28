@@ -1,0 +1,2056 @@
+{
+  "source": "GamHub Jobs v94",
+  "companies": [
+    {
+      "id": "insist-global",
+      "data": {
+        "name": "InSIST Global",
+        "industry": "IT & Tech",
+        "description": "InSIST Global is a technology company focused on solving local challenges with technology. It offers ICT solutions and services to clients and partners in The Gambia.",
+        "mission": "",
+        "vision": "",
+        "email": "insistcommunications@gmail.com",
+        "phone": "",
+        "website": "https://www.insistglobal.com",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": []
+    },
+    {
+      "id": "giz",
+      "data": {
+        "name": "GIZ (Deutsche Gesellschaft für Internationale Zusammenarbeit)",
+        "industry": "International Development",
+        "description": "The German Agency for International Cooperation (GIZ) supports sustainable development and international cooperation. It works with governments, organizations and other partners on projects related to economic development, governance, climate, education and employment.",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "https://www.giz.de/en",
+        "social": "",
+        "size": "",
+        "founded": "1975",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": []
+    },
+    {
+      "id": "world-food-programme-wfp",
+      "data": {
+        "name": "World Food Programme (WFP)",
+        "industry": "Humanitarian Aid & International Development",
+        "description": "The United Nations World Food Programme (WFP) is the world’s largest humanitarian organization addressing hunger and food insecurity. It provides food assistance during emergencies and works with communities to improve nutrition, resilience and long-term food security.",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "https://www.wfp.org/countries/gambia",
+        "social": "",
+        "size": "",
+        "founded": "1961",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": []
+    },
+    {
+      "id": "nawec-gambia",
+      "data": {
+        "name": "NAWEC Gambia",
+        "industry": "Utilities",
+        "description": "The National Water and Electricity Company (NAWEC) is The Gambia’s primary public utility company, responsible for the generation, transmission and distribution of electricity, as well as the provision of water and sewerage services across the country.",
+        "mission": "",
+        "vision": "",
+        "email": "info@nawec.gm",
+        "phone": "+220 437 6090",
+        "website": "https://nawec.gm",
+        "social": "",
+        "size": "1,001–5,000 employees",
+        "founded": "1996",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Kanifing",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": []
+    },
+    {
+      "id": "actionaid-gambia",
+      "data": {
+        "name": "ActionAid Gambia",
+        "industry": "NGO",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "gambia@actionaid.org",
+        "phone": "",
+        "website": "https://actionaid.org/gambia",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Banjul",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": []
+    },
+    {
+      "id": "sos-childrens-village-gambia",
+      "data": {
+        "name": "SOS Children's Village The Gambia",
+        "industry": "NGO",
+        "description": "SOS Children's Village Bakoteh sits about 20km from Banjul and consists of twelve family houses providing homes for up to 120 children. The site also includes the SOS Hermann Gmeiner Technical Senior School, a higher secondary school opened in 1990.",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "+220 302 6135",
+        "website": "http://www.sosgambia.org/",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Bakoteh",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": []
+    },
+    {
+      "id": "gamcel-telecommunications",
+      "data": {
+        "name": "Gamcel Telecommunications",
+        "industry": "IT & Tech",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "jobs@gamcel.gm",
+        "phone": "",
+        "website": "https://gamcel.gm",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Brikama",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": []
+    },
+    {
+      "id": "qcell-gambia",
+      "data": {
+        "name": "QCell Gambia",
+        "industry": "IT & Tech",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "recruitment@qgroup.gm",
+        "phone": "",
+        "website": "https://qcell.gm",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Banjul",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "Benefits",
+          "Discounted staff mobile plans, Transport allowance, On-the-job technical training"
+        ]
+      ]
+    },
+    {
+      "id": "gambia-revenue-authority",
+      "data": {
+        "name": "Gambia Revenue Authority",
+        "industry": "Government",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "hr@gra.gm",
+        "phone": "",
+        "website": "https://gra.gm",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Banjul",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": []
+    },
+    {
+      "id": "africell-gambia",
+      "data": {
+        "name": "Africell Gambia",
+        "industry": "IT & Tech",
+        "description": "",
+        "mission": "To connect every Gambian to opportunity through reliable, affordable mobile and data services.",
+        "vision": "To be West Africa's most customer-loved telecommunications provider.",
+        "email": "talent@africell.gm",
+        "phone": "",
+        "website": "https://africell.gm",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Banjul",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "History",
+          "Africell launched operations in The Gambia as part of its West African expansion, building out mobile network coverage across the Greater Banjul Area and beyond."
+        ],
+        [
+          "Culture",
+          "A fast-paced, target-driven environment that rewards initiative. Teams work cross-functionally on network expansion, customer experience, and digital products, with regular town halls to keep everyone aligned on company direction."
+        ],
+        [
+          "Benefits",
+          "Health insurance for staff and dependents, Mobile data and airtime allowance, Annual performance bonus, Professional development and training budget"
+        ]
+      ]
+    },
+    {
+      "id": "srls-gambia",
+      "data": {
+        "name": "Students Revolving Loan Scheme (SRLS)",
+        "industry": "Public Institution",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Bijilo",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "About this listing",
+          "Named in its job advert on GamHub Jobs, which has no company profile for it."
+        ]
+      ]
+    },
+    {
+      "id": "catholic-relief-services-crs",
+      "data": {
+        "name": "Catholic Relief Services (CRS)",
+        "industry": "Humanitarian Aid & International Development",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Fajara",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "About this listing",
+          "Named in its job advert on GamHub Jobs, which has no company profile for it."
+        ]
+      ]
+    },
+    {
+      "id": "sesco-gambia",
+      "data": {
+        "name": "Sustainable Energy Services Company (SESco) Ltd",
+        "industry": "Energy",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Bakau",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "About this listing",
+          "Named in its job advert on GamHub Jobs, which has no company profile for it."
+        ]
+      ]
+    },
+    {
+      "id": "nccrm-gambia",
+      "data": {
+        "name": "National Early Warning and Response Mechanism Coordinating Centre (NCCRM)",
+        "industry": "Government",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Kololi",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "About this listing",
+          "Named in its job advert on GamHub Jobs, which has no company profile for it."
+        ]
+      ]
+    },
+    {
+      "id": "medisys-gambia-ltd",
+      "data": {
+        "name": "Medisys Gambia Ltd",
+        "industry": "Healthcare",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Brusubi",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "About this listing",
+          "Named in its job advert on GamHub Jobs, which has no company profile for it."
+        ]
+      ]
+    },
+    {
+      "id": "fsqa-gambia",
+      "data": {
+        "name": "Food Safety and Quality Authority of The Gambia (FSQA)",
+        "industry": "Government",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "About this listing",
+          "Named in its job advert on GamHub Jobs, which has no company profile for it."
+        ]
+      ]
+    },
+    {
+      "id": "reliance-financial-services",
+      "data": {
+        "name": "Reliance Financial Services",
+        "industry": "Banking & Finance",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Kairaba Avenue",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "About this listing",
+          "Named in its job advert on GamHub Jobs, which has no company profile for it."
+        ]
+      ]
+    },
+    {
+      "id": "defeat-ncd-partnership",
+      "data": {
+        "name": "Defeat-NCD Partnership",
+        "industry": "Healthcare",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Kairaba Avenue",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "About this listing",
+          "Named in its job advert on GamHub Jobs, which has no company profile for it."
+        ]
+      ]
+    },
+    {
+      "id": "transgambia-bridge-company",
+      "data": {
+        "name": "Transgambia Bridge Company Ltd (TBC Ltd)",
+        "industry": "Transport & Logistics",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Bereto",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "About this listing",
+          "Named in its job advert on GamHub Jobs, which has no company profile for it."
+        ]
+      ]
+    },
+    {
+      "id": "wave",
+      "data": {
+        "name": "Wave",
+        "industry": "Financial Services",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Kotu",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "About this listing",
+          "Named in its job advert on GamHub Jobs, which has no company profile for it."
+        ]
+      ]
+    },
+    {
+      "id": "banjul-international-convention-centre-bicc",
+      "data": {
+        "name": "Banjul International Convention Centre Limited (BICC Ltd)",
+        "industry": "Hospitality & Events",
+        "description": "",
+        "mission": "",
+        "vision": "",
+        "email": "",
+        "phone": "",
+        "website": "",
+        "social": "",
+        "size": "",
+        "founded": "",
+        "logo": "",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Bijilo",
+          "address": ""
+        },
+        "operatesIn": [],
+        "status": "published"
+      },
+      "more": [
+        [
+          "About this listing",
+          "Named in its job advert on GamHub Jobs, which has no company profile for it."
+        ]
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "finance-admin-manager-srls",
+      "companyRef": "srls-gambia",
+      "data": {
+        "companyId": "",
+        "title": "Finance and Administration Manager",
+        "department": "",
+        "category": "Finance",
+        "description": "The Students Revolving Loan Scheme (SRLS), a statutory public institution established by an Act of the National Assembly in 2025 to expand equitable access to tertiary, higher, and technical and vocational education through sustainable student financing, is hiring a Finance and Administration Manager, reporting to the Executive Director. The manager leads the Finance and Administration Department, supervises the Finance Assistant and Administrative Assistant, and works closely with the Executive Director and other units to strengthen the Scheme's financial sustainability and operational effectiveness. Key responsibilities: leading financial management, budgeting, accounting, cash flow planning and financial reporting; preparing and monitoring annual budgets and providing financial analysis; ensuring compliance with financial regulations, accounting standards, institutional policies and audit requirements; establishing internal financial controls and risk management procedures; coordinating with the Loans Management Unit on loan disbursement, repayment reconciliation and portfolio reporting; overseeing office administration, records, logistics, facilities and assets; coordinating human resource administration; supporting procurement planning and administration; supervising and mentoring staff; supporting resource mobilisation and financial sustainability planning; and preparing periodic reports for Management and the Governing Board.",
+        "responsibilities": "",
+        "qualifications": "• Bachelor's degree in Accounting, Finance, Financial Management, Business Administration (Accounting or Finance) or a closely related field; a relevant Master's degree is an added advantage\n• A recognised professional accounting qualification such as ACCA, CPA, CIMA or equivalent is highly desirable; candidates actively pursuing one are encouraged to apply\n• Minimum 5 years' relevant professional experience in accounting, finance, budgeting, auditing or financial management\n• Demonstrated experience in financial reporting, budgeting and accounting systems\n• Experience supervising staff or coordinating financial and administrative functions\n• Experience in public institutions, statutory bodies, development organisations or regulated financial environments is an advantage\n• Proficiency in Microsoft Excel and computerised accounting systems; understanding of financial controls, compliance and audit processes\n• Strong organisational, analytical, problem-solving, communication, interpersonal and supervisory skills; high standards of integrity, professionalism and confidentiality",
+        "experience": "5+ years (accounting, finance, budgeting, auditing or financial management)",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Bijilo",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [
+          "Opportunities for continuous professional development, including relevant training, mentoring and support toward professional accounting qualifications (subject to institutional policies and resources); room to grow into greater responsibilities as the Scheme grows."
+        ],
+        "apply": {
+          "email": "info@srls.gm",
+          "url": "",
+          "instructions": "Email a cover letter, updated CV, copies of relevant academic and professional certificates and the contact details of at least two professional referees to info@srls.gm. Subject line: Application – Finance and Administration Manager. Deadline: Friday, 4 December 2026. Only shortlisted candidates will be contacted. Qualified female candidates are strongly encouraged to apply."
+        },
+        "deadline": "2026-12-04",
+        "status": "published",
+        "publishedAt": 1795176000000
+      }
+    },
+    {
+      "id": "finance-manager-crs",
+      "companyRef": "catholic-relief-services-crs",
+      "data": {
+        "companyId": "",
+        "title": "Finance Manager",
+        "department": "",
+        "category": "Finance",
+        "description": "Catholic Relief Services (CRS) is hiring a Finance Manager for its Country Program in The Gambia to ensure a high level of resource stewardship, strict financial accountability and financial risk management, while strengthening the effectiveness and robustness of the Country Program's and its partners' financial management systems, processes and practices. Key responsibilities: developing and managing financial processes and giving proactive advice and support to managers, staff and subrecipients across the whole project cycle, in compliance with CRS policies, GAAP, donor rules and legal requirements; directing budget development and management (Annual Program Plans and project budgets); ensuring the integrity of accounting information, quality control and a reliable audit trail; leading financial data analysis and projections to support the Senior Management Team and Program/Project Managers; managing and coaching direct reports; overseeing accurate and timely reporting to CP managers, the Regional Office, HQ/Finance, donors and local government entities; assessing and strengthening the financial management capacity of staff and subrecipients; and leading efforts to close audit findings in a timely and sustainable way.",
+        "responsibilities": "",
+        "qualifications": "• B.A. degree in Accounting, Finance, Economics or Business Administration with courses in accounting, or a qualification in accounting (CPA/ACCA or equivalent); MBA or Master's degree in a related field with a focus on accounting preferred; a professional accounting certification highly preferred\n• Minimum 5 years' experience in a similar position, preferably with an international NGO (additional education may substitute for some experience)\n• Excellent analytical skills and sound judgement; very good planning, monitoring and organisational skills\n• Proactive, resourceful, solutions- and results-oriented; able to work collaboratively; ethical conduct\n• Preferred: knowledge of public donors' regulations; substantial budgeting, budget/expense analysis and accounting experience; knowledge of local tax law and regulatory reporting; staff management experience; strong experience presenting and facilitating on financial management topics\n• Proficiency in MS Office (Excel, Word, PowerPoint, Visio) and web conferencing applications; knowledge of SunSystems or similar financial reporting software highly preferred",
+        "experience": "5+ years in a similar position (preferably with an international NGO)",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Fajara",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [
+          "Benefits based on the country of employment; a collaborative, mission-driven work culture committed to improving the lives of the poor."
+        ],
+        "apply": {
+          "email": "",
+          "url": "https://gamhubjobs.com",
+          "instructions": "Apply through the CRS Careers portal (Finance Manager – CRS Careers) by 4 December 2026. CRS prioritises citizens/permanent residents of countries where it has offices, and offers are contingent on the ability to legally work in The Gambia."
+        },
+        "deadline": "2026-12-04",
+        "status": "published",
+        "publishedAt": 1795176000000
+      }
+    },
+    {
+      "id": "engineering-asset-investment-manager-sesco",
+      "companyRef": "sesco-gambia",
+      "data": {
+        "companyId": "",
+        "title": "Engineering Asset & Investment Manager",
+        "department": "",
+        "category": "Engineering",
+        "description": "The Sustainable Energy Services Company (SESco) Ltd, created to provide sustainable, cost-effective and clean energy supply and services to public-sector schools and health facilities, and implementing the installation of up to 1,100 solar PV systems with battery storage financed by the European Investment Bank, is hiring a permanent Engineering Asset & Investment Manager within the Senior Management Team, reporting to the General Manager. The role manages investments in solar PV power assets, seeks performance improvements and pursues special value-added projects: identifying, planning and implementing projects that enhance asset life and value, and providing cross-functional support for commercial and engineering operating solutions. The manager ensures best practice in safety, quality and environmental performance, enhances each project's returns and value, ensures compliance with contractual agreements, acts as the primary point of contact for all asset management activities, and works with the Technical & O&M Manager, Commercial Manager and Financial Manager. Also prepares and supports Management Information System (MIS) reporting for the Senior Management Team and Board of Directors, and supports setting up M&E systems and the asset register.",
+        "responsibilities": "",
+        "qualifications": "• Degree in engineering or a related discipline preferred; postgraduate management/leadership experience in Engineering Project Management is a distinct advantage\n• Five years' experience in power sector management and three years supporting overall asset management\n• Experience supporting asset management registers and building data systems for MIS reports\n• Experience with financial tools and principles such as cost/benefit analysis, accounting standards, budgeting and financial modelling\n• Practical project management experience in an engineering environment; leading or participating in high-level power project negotiations is an advantage\n• Solid understanding of power delivery concepts and operations; familiarity with commercial structures in the power sector, and with project finance and capital structures\n• Experience building or working with spreadsheet-based models for engineering and operations\n• Strong critical thinking, report writing (Excel, Word, PowerPoint), communication, organisational skills and attention to detail",
+        "experience": "5+ years in power sector management and 3+ years supporting asset management",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Bakau",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [],
+        "apply": {
+          "email": "mchoi@sesco.gm",
+          "url": "",
+          "instructions": "Submit an expression of interest (cover letter and CV as one PDF file) by email to Mustapha Choi, General Manager, SESco (mchoi@sesco.gm), with a copy to Mr. Lamin Conteh, SESco Technical Manager (lconteh@sesco.gm). Attn: The General Manager, Sustainable Energy Services Company, Cape Point, Bakau. Hard copies will not be accepted. Deadline: Friday, 11 December 2026 at 17:00 GMT. Female candidates are encouraged to apply."
+        },
+        "deadline": "2026-12-11",
+        "status": "published",
+        "publishedAt": 1795176000000
+      }
+    },
+    {
+      "id": "driver-a-reputable-company-bakau",
+      "companyRef": "a-reputable-company",
+      "data": {
+        "companyId": "",
+        "title": "Driver",
+        "department": "",
+        "category": "Logistics & Transport",
+        "description": "A reputable company based in Bakau is seeking an enthusiastic, qualified and experienced Driver. The successful applicant must be able to drive within and outside The Gambia, including Senegal, and work with minimal supervision.",
+        "responsibilities": "",
+        "qualifications": "• Qualified and experienced driver with work experience in driving\n• Holder of a valid Gambian driver's licence\n• Minimum of five (5) years of driving experience\n• Ability to drive within and outside The Gambia (including Senegal)\n• Good communication skills in English\n• At least 25 years of age\n• Honest and reliable, able to work with minimal supervision",
+        "experience": "5+ years of driving experience",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Bakau",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [],
+        "apply": {
+          "email": "hggambialtd@hotmail.co.uk",
+          "url": "",
+          "instructions": "Email copies of your CV and relevant certificates or licence to hggambialtd@hotmail.co.uk, or post them to P.O. Box 4660, Bakau, The Gambia. Tel: 833833161 / 872252268. Deadline: 20 December 2026."
+        },
+        "deadline": "2026-12-20",
+        "status": "published",
+        "publishedAt": 1795176000000
+      }
+    },
+    {
+      "id": "finance-admin-manager-nccrm",
+      "companyRef": "nccrm-gambia",
+      "data": {
+        "companyId": "",
+        "title": "Finance & Administration Manager",
+        "department": "",
+        "category": "Finance",
+        "description": "The National Early Warning and Response Mechanism Coordinating Centre (NCCRM) is hiring a Finance & Administration Manager, reporting to the Director General, to ensure the effective functioning of the Centre in matters of finance and administration and to provide overall supervision of its operations in line with sound financial management and accounting principles. Key responsibilities: organising and leading administrative functions in line with organisational policies and procedures; ensuring compliance with the financial procedures of the Centre's financing agreements; translating executive goals into internal administrative procedures and workflow guidelines; preparing monthly, quarterly and annual financial statements, balance sheets and profit/loss reports; managing accounts payable/receivable, general ledgers, bank reconciliations and staff payroll; developing annual budgets, tracking expenditure and managing cash flow projections; managing purchasing agreements, vendor relationships, equipment tracking and asset registers; ensuring all transactions comply with internal policies and the laws and regulations of The Gambia; and designing and enforcing financial and administrative safeguards to prevent waste or miscalculation.",
+        "responsibilities": "",
+        "qualifications": "• Minimum of a Bachelor's degree in Accounting or Business Administration\n• Minimum of ten (10) years' relevant professional experience, or eight (8) years with an advanced degree\n• Good knowledge of Microsoft Office tools (Word, Excel, PowerPoint, Email)\n• Strong interpersonal and leadership skills and a demonstrated capacity to prioritise activities and deliver timely results\n• Excellent oral and written communication skills",
+        "experience": "10+ years (or 8+ years with an advanced degree)",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Kololi",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "Grade D of the Agency's pay scale"
+        },
+        "benefits": [],
+        "apply": {
+          "email": "info@nccrm.gov.gm",
+          "url": "",
+          "instructions": "Email your application and all relevant documents to info@nccrm.gov.gm, or drop them off at the NCCRM office at Kololi New Road, Senegambia (C7RM+CV8). Enquiries: 87 735 6607. Deadline: 18 December 2026."
+        },
+        "deadline": "2026-12-18",
+        "status": "published",
+        "publishedAt": 1795003200000
+      }
+    },
+    {
+      "id": "sales-officer-medisys",
+      "companyRef": "medisys-gambia-ltd",
+      "data": {
+        "companyId": "",
+        "title": "Sales Officer",
+        "department": "",
+        "category": "Sales & Marketing",
+        "description": "Medisys Gambia Ltd, a team dedicated to advancing healthcare through quality medical devices, laboratory solutions and exceptional service, is hiring a full-time Sales Officer in Brusubi. Key responsibilities: assisting in identifying potential clients; assisting in preparing proposals, quotations and reports; managing client databases and maintaining accurate sales records; and supporting marketing campaigns and product launches.",
+        "responsibilities": "",
+        "qualifications": "• Diploma or degree in Biology or a related field\n• Diploma or degree in Sales/Marketing or a related field\n• Basic computer skills (Microsoft Office and CRM software)\n• Good written and verbal communication and organisational skills\n• Background in the healthcare sector is an added advantage",
+        "experience": "Healthcare-sector background is an added advantage",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Brusubi",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [],
+        "apply": {
+          "email": "medisysgambialtd@gmail.com",
+          "url": "",
+          "instructions": "Send your application and CV to medisysgambialtd@gmail.com and sales@medisysgambia.com. Deadline: 15 December 2026."
+        },
+        "deadline": "2026-12-15",
+        "status": "published",
+        "publishedAt": 1795003200000
+      }
+    },
+    {
+      "id": "internal-audit-accounts-assistant-a-reputable-company",
+      "companyRef": "a-reputable-company",
+      "data": {
+        "companyId": "",
+        "title": "Internal Audit & Accounts Assistant",
+        "department": "",
+        "category": "Finance",
+        "description": "An established private-sector company based in Banjul is seeking a motivated, analytical and detail-oriented Internal Audit & Accounts Assistant for a full-time, on-site role. This is not simply a bookkeeping position: the successful candidate will primarily support internal audit, financial verification and operational data reconciliation, while also assisting with routine accounting. Key responsibilities: internal audit and operational reconciliation (reconciling operational reports against invoices, accounting records and supporting documents; reviewing transactions for discrepancies, missing entries and duplicates; investigating unexplained differences; supporting periodic verification of inventory and fixed assets); Excel and data analysis (cleaning, comparing and analysing datasets using formulas, XLOOKUP/VLOOKUP, SUMIFS and PivotTables; preparing reconciliation schedules and management summaries); accounting and financial support (bookkeeping, bank, supplier and customer reconciliations, verifying invoices, receipts and vouchers, month-end support and schedules for external audits); and internal controls and reporting (documenting findings, following up on corrective actions, recommending practical improvements and supporting compliance with company policies).",
+        "responsibilities": "",
+        "qualifications": "• Diploma or Bachelor's degree in Accounting, Finance or a related discipline\n• 2–4 years' relevant experience in accounting, auditing, financial reconciliation or a related role\n• Strong Microsoft Excel proficiency (formulas, lookups, PivotTables, data cleaning and reconciliation) is essential\n• Good understanding of accounting principles, financial transactions and bookkeeping; experience with bank reconciliations, invoice verification and record-keeping\n• Strong numerical, analytical and problem-solving abilities; excellent attention to detail and organisation\n• Able to work independently, manage multiple assignments and meet deadlines; good written and verbal communication\n• Advantage: familiarity with accounting software such as QuickBooks; previous internal audit or operational data analysis experience",
+        "experience": "2–4 years (accounting, auditing, financial reconciliation or a related role)",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Banjul",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [],
+        "apply": {
+          "email": "",
+          "url": "https://gamhubjobs.com",
+          "instructions": "Complete the online application form. Deadline: 30 November 2026. Shortlisted candidates will be required to complete a practical Microsoft Excel and data reconciliation assessment; only shortlisted candidates will be contacted."
+        },
+        "deadline": "2026-11-30",
+        "status": "published",
+        "publishedAt": 1795003200000
+      }
+    },
+    {
+      "id": "food-control-director-fsqa",
+      "companyRef": "fsqa-gambia",
+      "data": {
+        "companyId": "",
+        "title": "Food Control Director",
+        "department": "",
+        "category": "Operations",
+        "description": "The Food Safety and Quality Authority of The Gambia (FSQA) is hiring a Food Control Director, reporting to the Director General, to ensure the effective functioning of the Food Control Department in planning, programming, monitoring and overall supervision of its operations and the implementation of official controls in relation to food. Specific tasks: preparing annual work programmes, budgets, and quarterly and annual reports; preparing annual inspection and facilities audit plans and reports; preparing and managing inspection guidelines, SOPs and reports; preparing risk profiles for different types of food business; guiding and mentoring food business operators on compliance with official controls; providing technical leadership, including for inspections outside working hours; providing food safety personnel at official borders for inspection and certification of food imports and exports; managing delegation of authority to other bodies (MOUs) and auditing delegated control functions; ensuring effective animal feed controls nationwide; managing and staffing regional offices; maintaining the list of licensed establishments and issuing import and export certificates; preparing and implementing crisis management plans; updating the food safety information system; issuing legal compliance notices and collaborating with the Regulatory Affairs Director and the Ministry of Justice on prosecutions; designing a strategy for the integrity of official controls; maintaining a pool of trained Food Inspectors for a risk-based inspection system; providing technical leadership in risk management; appraising Department personnel; and carrying out other tasks assigned by the Director General.",
+        "responsibilities": "",
+        "qualifications": "• Minimum MSc in Food Sciences (including Food Technology, Food Safety, Food Hygiene), Veterinary Medicine, Plant Health, Fisheries and Aquaculture or a related field\n• Five (5) years' post-qualification working experience, including 5 years in a managerial or supervisory role\n• Experience in Food Safety & Quality Management is an added advantage\n• Advanced knowledge of a wide range of software (word processing, spreadsheets, presentations, email, internet)\n• Strong interpersonal and leadership skills, with demonstrated capacity to prioritise activities and deliver results in a timely manner",
+        "experience": "5+ years post-qualification (including 5 years in a managerial or supervisory role)",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "Grade IB of the Authority's pay scale"
+        },
+        "benefits": [],
+        "apply": {
+          "email": "ngaye@fsqa.gm",
+          "url": "",
+          "instructions": "Send all relevant documents to ngaye@fsqa.gm. Deadline: 17 December 2026."
+        },
+        "deadline": "2026-12-17",
+        "status": "published",
+        "publishedAt": 1794916800000
+      }
+    },
+    {
+      "id": "scientific-committee-member-fsqa",
+      "companyRef": "fsqa-gambia",
+      "data": {
+        "companyId": "",
+        "title": "Scientific Committee Member",
+        "department": "",
+        "category": "Other",
+        "description": "The Food Safety and Quality Authority of The Gambia (FSQA) has published the Terms of Reference of its Scientific Committee. The Committee is responsible for developing and proposing the Authority's scientific opinions, including the assessment of food safety risks, and for requesting information and research to support those assessments. It is composed of six independent scientific experts with relevant qualifications and experience, appointed by the Board of Directors on the advice of the Director General for a renewable period of three years, following a call for expressions of interest. Members choose a Chairperson and a Vice Chairperson from among themselves. The Committee issues scientific opinions at the request of the Board of Directors or on its own initiative, adopts opinions by majority (recording minority opinions), may request ad hoc working groups where a subject falls outside its members' competence, works to identify and resolve potential divergence with the opinions of other scientific bodies, and requires members to disclose any interest in a company or undertaking the Committee proposes to contract with and not take part in related deliberations or votes. The Authority's Scientific Affairs Directorate serves as the Committee's Secretariat.",
+        "responsibilities": "",
+        "qualifications": "• Independent scientific expert with relevant qualifications and experience in food and feed safety and related fields\n• Able to serve a renewable three-year term\n• Willingness to disclose any conflicts of interest and abstain from related deliberations",
+        "experience": "Relevant scientific qualifications and experience",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [],
+        "apply": {
+          "email": "ngaye@fsqa.gm",
+          "url": "",
+          "instructions": "Send all relevant documents to ngaye@fsqa.gm."
+        },
+        "deadline": "",
+        "status": "published",
+        "publishedAt": 1794916800000
+      }
+    },
+    {
+      "id": "digital-channel-manager-reliance-financial-services",
+      "companyRef": "reliance-financial-services",
+      "data": {
+        "companyId": "",
+        "title": "Digital Channel Manager",
+        "department": "",
+        "category": "IT & Tech",
+        "description": "Reliance Financial Services is hiring a Digital Channel Manager, reporting to the Head of Digital Innovation & Technology, to manage and grow its digital channels, including mobile and internet banking, mobile money, wallet services and self-service account opening. The aim is to increase active use and revenue, improve access for underserved customers and maintain reliable services, sound transaction controls and timely customer support. Key responsibilities: managing channel performance and customer adoption (tracking transaction volumes, active customers, fees and commissions; helping customers register and keep using the service; training frontline staff; improving onboarding for women's finance groups, rural customers and other underserved segments); delivering new services and managing integrations (self-service account opening, wallet, bank-to-wallet and wallet-to-bank transfers, remittance payouts and bill payments through Gamswitch; coordinating with partners; leading business user acceptance testing); overseeing daily operations, reconciliation and settlement (monitoring channel availability and failed or pending transactions, daily, weekly and month-end reconciliations, partner settlements and float limits); and maintaining control, reporting and team readiness (operating procedures, Central Bank of The Gambia compliance, tracking audit actions, monthly digital channels dashboard, quarterly Board reporting, and coaching assigned staff).",
+        "responsibilities": "",
+        "qualifications": "• Bachelor's degree in Banking and Finance, Business Administration, Information Technology or a related field, or equivalent relevant experience\n• At least 5 years' relevant experience in digital banking, mobile money, payments, fintech or microfinance, including responsibility for a channel, service or team\n• Practical experience in transaction monitoring, reconciliation, settlement, customer issue resolution and partner management\n• Experience defining business requirements, leading user acceptance testing or coordinating service rollouts\n• Familiarity with BankOne and The Gambia's payments ecosystem is desirable\n• Strong analytical, reporting and communication skills\n• Proficiency in English is required; a Gambian language is an advantage",
+        "experience": "5+ years (digital banking, mobile money, payments, fintech or microfinance)",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Kairaba Avenue",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [],
+        "apply": {
+          "email": "",
+          "url": "https://gamhubjobs.com",
+          "instructions": "Submit your application and CV in hard copy, addressed to the HR Manager, Reliance Financial Services, 46a Kairaba Avenue. Deadline: 27 November 2026."
+        },
+        "deadline": "2026-11-27",
+        "status": "published",
+        "publishedAt": 1794571200000
+      }
+    },
+    {
+      "id": "nurse-early-screening-ncd-defeat-ncd",
+      "companyRef": "defeat-ncd-partnership",
+      "data": {
+        "companyId": "",
+        "title": "Nurse – Early Screening Programme for NCDs",
+        "department": "",
+        "category": "Healthcare",
+        "description": "The Defeat-NCD Partnership, an international not-for-profit working to reduce premature mortality from non-communicable diseases (SDG 3.4), is launching a Mobile Medical Unit (MMU) Early Screening Programme and is hiring a Nurse, reporting to the Medical Officer and Programme Lead of the Gambia NCD Programme. The programme focuses on early detection, digital data collection, risk analysis and referrals for conditions such as diabetes, hypertension, cardiovascular diseases, and breast, cervical and oral cancer. Key duties: clinical responsibilities (assisting patient assessments and screenings, measuring vitals, glucose and blood pressure, collecting and preparing samples, basic first aid, risk factor analysis and referrals, infection prevention and control); community engagement (educating patients and families on NCD prevention, distributing materials, working with community leaders, NGOs and health workers, facilitating health education sessions); programme coordination (supporting outreach planning, mobilising communities, managing medical supplies and equipment in the unit); data management and reporting (accurate patient records, data digitalisation, monthly and quarterly reports); and professional conduct and training (nursing ethics, confidentiality, mentoring junior staff and community health workers). Fixed-term, initially one year and renewable subject to performance and funding; regular travel to communities in the mobile medical bus and referral facilities, including remote areas.",
+        "responsibilities": "",
+        "qualifications": "• Diploma or degree in Nursing from a recognised institution\n• Valid nursing registration/licence in The Gambia\n• Minimum 2 years' clinical experience, preferably in community health, NCD management or mobile outreach programmes\n• Strong communication and interpersonal skills, with the ability to engage diverse communities\n• Previous involvement in community health outreach; familiarity with digital health tools for data collection; experience in NCD and cancer screening\n• Ability to work in remote and resource-limited settings; strong teamwork and coordination\n• Excellent verbal and written English and proficiency in at least one programme-community language such as Mandinka, Wolof, Fula or Jola\n• Gambian citizen with authorisation to work in The Gambia",
+        "experience": "2+ years (clinical, preferably community health, NCD management or mobile outreach)",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Kairaba Avenue",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "Commensurate with qualifications and experience"
+        },
+        "benefits": [],
+        "apply": {
+          "email": "secretariat@defeat-ncd.org",
+          "url": "",
+          "instructions": "Email a cover letter, detailed CV, copies of academic and professional certificates and the names and contact details of two professional referees to secretariat@defeat-ncd.org. Subject line: the job title applied for – the location applied for. Deadline: 15 December 2026. Applications are reviewed on a rolling basis. Gambian citizens with authorisation to work in The Gambia only; Ministry of Health employees are not eligible."
+        },
+        "deadline": "2026-12-15",
+        "status": "published",
+        "publishedAt": 1794398400000
+      }
+    },
+    {
+      "id": "junior-medical-officer-early-screening-ncd-defeat-ncd",
+      "companyRef": "defeat-ncd-partnership",
+      "data": {
+        "companyId": "",
+        "title": "Junior Medical Officer – Early Screening Programme for NCDs",
+        "department": "",
+        "category": "Healthcare",
+        "description": "The Defeat-NCD Partnership is launching a Mobile Medical Unit (MMU) Early Screening Programme and is hiring a Junior Medical Officer, working under the Medical Officer and Programme Lead of the Gambia NCD Programme, to deliver screening services for hypertension, diabetes, obesity, cardiovascular diseases, breast cancer, sickle cell anaemia and other NCDs in remote and underserved communities. Key duties: clinical responsibilities (early screening, diagnostic evaluations and risk assessment, physical examinations, interpreting diagnostic tests, lifestyle counselling, overseeing sample collection, and referrals to secondary or specialised care); programme coordination and supervision (overseeing daily MMU operations, supervising and mentoring the MMU nurse and driver, planning community screening camps with community leaders, NGOs and health authorities, and ensuring stock of supplies and screening kits); data management, digitalisation and reporting (digitising patient data in real time using mHealth tools, risk analysis, monthly and quarterly reports, and confidential data handling); and community engagement and awareness (public awareness campaigns, strengthening referral networks, training community health workers, and supporting research and innovations such as telemedicine). Fixed-term, initially one year and renewable subject to performance and funding; constant travel for fieldwork in remote areas.",
+        "responsibilities": "",
+        "qualifications": "• Medical degree (MBBS, MD) or equivalent from a recognised institution\n• Full registration with the Medical Council in The Gambia\n• 1–2 years' clinical experience, preferably in NCD management, primary healthcare or community health settings\n• Experience in community screening programmes and public health\n• Proficiency in digital health tools for data collection and reporting\n• Strong interpersonal and leadership skills, with the ability to work in remote and resource-limited settings\n• Excellent verbal and written English and proficiency in at least one programme-community language such as Mandinka, Wolof, Fula or Jola\n• Experience in mobile health outreach; knowledge of national and international NCD guidelines; ability to coordinate logistics and field operations\n• Gambian citizen with authorisation to work in The Gambia",
+        "experience": "1–2 years (clinical, preferably NCD management, primary healthcare or community health)",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Kairaba Avenue",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "Commensurate with qualifications and experience"
+        },
+        "benefits": [],
+        "apply": {
+          "email": "secretariat@defeat-ncd.org",
+          "url": "",
+          "instructions": "Email a cover letter, detailed CV, copies of academic and professional certificates and the names and contact details of two professional referees to secretariat@defeat-ncd.org. Subject line: the job title applied for – the location applied for. Deadline: 15 December 2026. Applications are reviewed on a rolling basis; only shortlisted candidates will be contacted. Gambian citizens with authorisation to work in The Gambia only."
+        },
+        "deadline": "2026-12-15",
+        "status": "published",
+        "publishedAt": 1794398400000
+      }
+    },
+    {
+      "id": "business-development-intern-insist-global",
+      "companyRef": "insist-global",
+      "data": {
+        "companyId": "",
+        "title": "Business Development Intern",
+        "department": "",
+        "category": "Business Development",
+        "description": "InSIST Global (\"Solving local challenges with technology\") is hiring a paid, on-site Business Development Intern in The Gambia to support business growth, client acquisition, partner engagement and revenue-generating opportunities. Key responsibilities: lead generation and market research (researching potential clients, identifying new market opportunities and generating qualified leads); partnership support (identifying potential strategic partners and supporting partnership discussions, collaborations and stakeholder engagements); sales pipeline updates (keeping accurate records of leads, client interactions, business opportunities and follow-ups); client outreach and follow-ups (assisting with prospecting, outreach, business meetings, presentations and follow-ups with prospective and existing clients); proposals and contract documentation (assisting with business proposals, quotations, expressions of interest, tender submissions, MoUs and contract documents); business coordination with the Project Officer and relevant teams on client requirements, commercial documentation and engagements; and reporting regularly on business development activities, leads, proposals, client engagements and opportunities.",
+        "responsibilities": "",
+        "qualifications": "• Strong communication and interpersonal skills\n• A proactive, results-oriented individual with initiative\n• Willingness to learn and grow in business development\n• No prior experience required (entry-level)",
+        "experience": "No experience required (entry-level)",
+        "skills": [],
+        "employment": ["internship"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "Paid internship"
+        },
+        "benefits": ["Paid internship; mentorship and learning; hands-on experience."],
+        "apply": {
+          "email": "insistcommunications@gmail.com",
+          "url": "",
+          "instructions": "Send your CV and a cover letter to insistcommunications@gmail.com, stating the position applied for in the subject line. Recruitment is urgent."
+        },
+        "deadline": "",
+        "status": "published",
+        "publishedAt": 1794571200000
+      }
+    },
+    {
+      "id": "brand-communications-intern-insist-global",
+      "companyRef": "insist-global",
+      "data": {
+        "companyId": "",
+        "title": "Brand & Communications Intern",
+        "department": "",
+        "category": "Marketing & Communications",
+        "description": "InSIST Global (\"Solving local challenges with technology\") is hiring a paid, on-site Brand & Communications Intern in The Gambia to support its brand, marketing and communications activities and strengthen its visibility, engagement and market presence across digital and offline channels. Key responsibilities: brand management (supporting the development and consistent application of the brand identity across digital platforms and materials); social media content and scheduling (managing LinkedIn, Facebook, Instagram and TikTok, creating content calendars, scheduling posts and monitoring engagement); graphic design (flyers, banners, presentations and advertisements using Canva, Photoshop, Illustrator or similar tools); photography and short-form video (capturing and editing photos, short videos, reels and event highlights); copywriting (captions, marketing copy, newsletters and announcements); marketing campaigns (planning and executing digital and physical campaigns, social media ads, product promotions and activations); customer engagement (promotional initiatives to attract customers, generate enquiries and support lead generation); corporate communications (press releases, stakeholder communications and company announcements); events (supporting company events, product launches, exhibitions and brand awareness activities); and performance reporting (tracking social media performance, audience engagement, campaign results and marketing-generated leads, and preparing periodic reports).",
+        "responsibilities": "",
+        "qualifications": "• A creative individual with strong communication and content skills\n• A self-motivated, organised team player\n• Willingness to learn, experiment and contribute fresh ideas\n• Familiarity with design tools such as Canva, Photoshop or Illustrator is an advantage\n• No prior experience required (entry-level)",
+        "experience": "No experience required (entry-level)",
+        "skills": [],
+        "employment": ["internship"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "Paid internship"
+        },
+        "benefits": ["Paid internship; mentorship and learning; hands-on experience."],
+        "apply": {
+          "email": "insistcommunications@gmail.com",
+          "url": "",
+          "instructions": "Send your CV and a cover letter to insistcommunications@gmail.com, stating the position applied for in the subject line. Recruitment is urgent."
+        },
+        "deadline": "",
+        "status": "published",
+        "publishedAt": 1794571200000
+      }
+    },
+    {
+      "id": "hydraulic-modeler-nawec",
+      "companyRef": "nawec-gambia",
+      "data": {
+        "companyId": "",
+        "title": "Hydraulic Modeler",
+        "department": "",
+        "category": "Engineering",
+        "description": "NAWEC is hiring a Hydraulic Modeler, reporting to the Manager – Projects and Planning in the Water & Sewerage Business Unit, to develop, maintain and operate water supply hydraulic models and contribute to operational improvement initiatives and CAPEX proposals. The role supports evidence-based planning, optimisation of water distribution networks and efficient water service delivery across NAWEC's service areas. Key duties: project-managing the model build; building, calibrating and maintaining hydraulic models for water supply and sewerage systems; using models to establish network performance and identify operational issues; supporting the water distribution team with asset and modelling data; assisting strategic network planning, O&M strategies, level-of-service evaluations, risk/criticality prioritisation and rehabilitation or replacement strategies; supporting development controls and demand management; preparing management reports; mentoring junior team members; and acting as an internal technical resource on network performance.",
+        "responsibilities": "",
+        "qualifications": "• Bachelor's degree in a related technical field such as Engineering or Environmental Science\n• 3–5+ years' progressive water supply hydraulic modelling and master planning experience\n• Understanding of water systems hydraulics and strong analytical and problem-solving skills\n• Ability to prepare and present technical reports, train staff and manage stakeholders\n• Commitment to staying current with industry trends in engineering and hydraulic modelling",
+        "experience": "3–5+ years (water supply hydraulic modelling and master planning)",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Westfield",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [],
+        "apply": {
+          "email": "recruitment@nawec.gm",
+          "url": "",
+          "instructions": "Email a cover letter and updated CV in PDF format to recruitment@nawec.gm, stating the position applied for in the subject line. Deadline: 23 November 2026. Open to Gambian nationals only. Only shortlisted candidates will be contacted."
+        },
+        "deadline": "2026-11-23",
+        "status": "published",
+        "publishedAt": 1794225600000
+      }
+    },
+    {
+      "id": "executive-assistant-tbc",
+      "companyRef": "transgambia-bridge-company",
+      "data": {
+        "companyId": "",
+        "title": "Executive Assistant",
+        "department": "",
+        "category": "Administration",
+        "description": "Transgambia Bridge Company Ltd (TBC Ltd), the special purpose vehicle that operates the Senegambia Bridge under Africa50's Asset Recycling Programme, is hiring an Executive Assistant to support the Deputy General Manager. The role covers calendar and correspondence management, document and meeting-material preparation, travel and logistics coordination (flights, hotels, transport for team missions), meeting organisation and minute-taking, records and filing, presentations and briefing materials, monitoring commercial and sector trends, supporting internal events, and office management including coordination with suppliers.",
+        "responsibilities": "",
+        "qualifications": "• Minimum 5 years' relevant experience in an executive support, executive assistant or administrative role\n• Bachelor's degree in Business Administration or a related field; strong academic record preferred\n• Fluent English with strong business writing, proofreading and communication skills\n• Proficiency in Microsoft Word, Excel, PowerPoint and Outlook\n• Able to manage physical and electronic records and prepare professional documents and presentations\n• Willingness to use AI-enabled tools responsibly, verify generated content and observe confidentiality and data-protection requirements\n• Sound judgement, discretion and reliability\n• Desirable: ISO 9001:2015 / quality-management familiarity; document control, action tracking, audits and continuous-improvement experience; digital collaboration or records-management platforms",
+        "experience": "5+ years",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Bereto",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [],
+        "apply": {
+          "email": "apply@gamjobs.com",
+          "url": "",
+          "instructions": "Send your CV, cover letter and copies of relevant documents to apply@gamjobs.com. Deadline: 6 December 2026. Applications are reviewed on a rolling basis and only shortlisted candidates will be contacted."
+        },
+        "deadline": "2026-12-06",
+        "status": "published",
+        "publishedAt": 1793966400000
+      }
+    },
+    {
+      "id": "traffic-manager-tbc",
+      "companyRef": "transgambia-bridge-company",
+      "data": {
+        "companyId": "",
+        "title": "Traffic Manager",
+        "department": "",
+        "category": "Operations",
+        "description": "Transgambia Bridge Company Ltd (TBC Ltd) is hiring a Traffic Manager, reporting to the Deputy General Manager, to ensure the safe, efficient and uninterrupted movement of traffic across the Senegambia Bridge and its access roads. The role leads Control Room operations (CCTV, AI package, vehicle tracking), incident management and emergency response, Patroller and field operations, traffic data and KPI reporting, staff management and training, traffic safety and maintenance coordination (work zones, lane closures), stakeholder coordination with the Gambia Police Force, Fire Brigade, ambulance services and NRA, continuous improvement of traffic plans and SOPs, and management of the TBC vehicle fleet. Direct reports: Traffic Control Room Operators, Mechanic and Patrollers. Shift-based, including weekends and public holidays.",
+        "responsibilities": "",
+        "qualifications": "• Bachelor's degree in Civil Engineering, Transport Engineering, Traffic Engineering, Transport Management or a related discipline\n• At least 10 years' professional experience in traffic operations, transport infrastructure operations, road safety, incident management or highway operations\n• Demonstrable experience supervising operational teams and coordinating field activities\n• Experience in operational reporting, data analysis and performance monitoring\n• Competence with computer applications and operational monitoring systems\n• Desirable: highway, bridge, toll-road or concession operations; training or certification in Traffic Incident Management, Road Safety or Emergency Response; ITS, CCTV and traffic surveillance experience; experience developing traffic management plans and emergency response arrangements",
+        "experience": "10+ years",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Farafenni",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [],
+        "apply": {
+          "email": "apply@gamjobs.com",
+          "url": "",
+          "instructions": "Send your application to apply@gamjobs.com. Deadline: 6 December 2026. Applications are reviewed on a rolling basis and only shortlisted candidates will be contacted."
+        },
+        "deadline": "2026-12-06",
+        "status": "published",
+        "publishedAt": 1793966400000
+      }
+    },
+    {
+      "id": "business-development-assistant-front-office",
+      "companyRef": "a-reputable-company",
+      "data": {
+        "companyId": "",
+        "title": "Business Development Assistant (Front Office)",
+        "department": "",
+        "category": "Business Development",
+        "description": "A Brusubi-based ICT company is hiring a Business Development Assistant (Front Office) to combine front-desk duties with sales and marketing support. Duties include answering phones and directing calls, greeting visitors, handling enquiries and brochures, taking messages, receiving packages and mail, office correspondence and registers, supervising the cleaner, assisting with student registration, class scheduling and certificate issuing, in-office sales and telemarketing, updating price lists, registering incoming and outgoing equipment for the support department, assisting Finance with debt recovery, payments and receipting, maintaining the job-card file, monitoring the enquiries inbox, communicating with local suppliers, supporting the marketing plan, and updating the website, social media, photo library and sales statistics database.",
+        "responsibilities": "",
+        "qualifications": "• Bachelor's degree in Business Administration, Marketing, Management or a related field\n• At least 2 years' experience in business development, customer service, sales, administration or front office operations\n• Excellent communication, interpersonal and customer service skills\n• Good knowledge of Microsoft Office and general administrative procedures\n• Strong organisational, planning and multitasking abilities\n• Proactive, self-motivated, reliable, detail-oriented and results-driven; able to work independently, under pressure and to deadlines\n• Professionalism, discretion and confidentiality",
+        "experience": "2+ years",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Brusubi",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [],
+        "apply": {
+          "email": "enquiries@niftyict.com",
+          "url": "",
+          "instructions": "Submit your cover letter, CV and any supporting documents to enquiries@niftyict.com no later than 5 December 2026. Only shortlisted candidates will be contacted."
+        },
+        "deadline": "2026-12-05",
+        "status": "published",
+        "publishedAt": 1793880000000
+      }
+    },
+    {
+      "id": "partner-operations-representative-wave",
+      "companyRef": "wave",
+      "data": {
+        "companyId": "",
+        "title": "Partner Operations Representative",
+        "department": "",
+        "category": "Operations",
+        "description": "Wave, the mobile-money company working to make Africa the first cashless continent, is hiring a permanent Partner Operations Representative in Kotu. In the integration team, you will help incorporate bill-pay functionality into Wave's apps, maintain the reliability of these features, ensure sufficient funding for business accounts and nurture partner relationships. Duties include managing operationally escalated cases from Support, interpreting user information, analysing data in Periscope, providing operational support and streamlining payment management, communicating clearly with users on issues and claims, escalating cases, claims and outages to partners, keeping organised records, and communicating requirements to the engineering team without needing product-manager intervention. Work authorisation in The Gambia is required.",
+        "responsibilities": "",
+        "qualifications": "• University degree in IT, finance or a related discipline\n• 2+ years' experience in a comparable position (Customer Service, Back Office)\n• Basic technical knowledge and sense of ownership\n• Highly organised, independent and self-driven\n• Fluency in English and local languages\n• Advantages: banking, financial-institution, mobile-wallet or money-transfer background; SQL proficiency (not mandatory)",
+        "experience": "2+ years (Customer Service, Back Office)",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Kotu",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "Competitive, calculated using a transparent formula"
+        },
+        "benefits": [
+          "Competitive salary; generous health insurance for you and your dependents; parental leave (26 weeks for mothers, 4 weeks for fathers) and subsidised child care; airtime; free food and a beautiful office."
+        ],
+        "apply": {
+          "email": "",
+          "url": "https://www.wave.com/en/careers/job/6197601004?gh_jid=6197601004",
+          "instructions": "Submit your resume via https://www.wave.com/en/careers/job/6197601004?gh_jid=6197601004."
+        },
+        "deadline": "2026-12-05",
+        "status": "published",
+        "publishedAt": 1793880000000
+      }
+    },
+    {
+      "id": "executive-assistant-ceo-bicc",
+      "companyRef": "banjul-international-convention-centre-bicc",
+      "data": {
+        "companyId": "",
+        "title": "Executive Assistant to the Chief Executive Officer",
+        "department": "",
+        "category": "Administration",
+        "description": "Banjul International Convention Centre Limited (BICC Ltd) is hiring an Executive Assistant to the CEO, based at the SDKJ International Conference Centre in Bijilo, to provide high-level administrative, executive and coordination support. Duties include managing the CEO's diary, appointments and engagements; preparing correspondence, reports, briefing notes, presentations and speeches; supporting Management and Board meetings and following up on action points; coordinating communication with internal and external stakeholders; supporting VIP visits, official functions, conferences and BICC events; managing confidential records; coordinating travel and logistics; research and briefs; and special assignments. Flexibility to work beyond normal hours for official events is required.",
+        "responsibilities": "",
+        "qualifications": "• Bachelor's degree, HND or Diploma in Business Administration, Management, Public Administration, Communications, Office Administration or a related field\n• At least 3 years' experience in executive assistance, administration, management support or a similar role\n• Advantage: experience supporting a senior executive, CEO, Managing Director or Board; hospitality, events, government, corporate or international-organisation experience is desirable\n• Excellent communication, writing, editing and document-preparation skills\n• High level of confidentiality, integrity and professionalism\n• Strong organisation, time management and attention to detail; good knowledge of Microsoft Office\n• Strong stakeholder-management skills; able to work independently and meet deadlines",
+        "experience": "3+ years",
+        "skills": [],
+        "employment": ["full-time"],
+        "arrangement": "onsite",
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Bijilo",
+          "address": ""
+        },
+        "openTo": "country",
+        "eligibleCountries": [],
+        "relocation": false,
+        "visa": "not-said",
+        "workPermit": "",
+        "countryRequirements": "",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": ""
+        },
+        "benefits": [],
+        "apply": {
+          "email": "ebrimak.jatta@biccgm.com",
+          "url": "",
+          "instructions": "Email your CV and cover letter to ebrimak.jatta@biccgm.com, or deliver hard copies to the Sir Dawda Kairaba Jawara International Conference Centre (SDKJ-ICC), Bijilo. Deadline: 30 November 2026. Only shortlisted candidates will be contacted."
+        },
+        "deadline": "2026-11-30",
+        "status": "published",
+        "publishedAt": 1793880000000
+      }
+    }
+  ],
+  "talent": [
+    {
+      "id": "sample-1",
+      "data": {
+        "name": "Fatou Jallow",
+        "photo": "",
+        "title": "Senior Marketing Manager",
+        "category": "Marketing",
+        "experience": "5–10 years",
+        "availability": "Open to Offers",
+        "summary": "Results-driven marketing professional with 7 years across banking and FMCG sectors in The Gambia. Specialising in digital campaigns, brand strategy, and team leadership. Led campaigns that grew social reach by 40% and drove measurable sales uplift.",
+        "skills": [
+          "Digital Marketing",
+          "Brand Strategy",
+          "Google Ads",
+          "Meta Ads",
+          "Team Leadership",
+          "Analytics"
+        ],
+        "workHistory": [
+          {
+            "role": "Senior Marketing Manager",
+            "company": "Trust Bank Gambia",
+            "period": "2021 – Present",
+            "description": "Own digital strategy and brand campaigns across all consumer banking products.",
+            "achievements": [
+              "Grew social reach 40% year-on-year",
+              "Launched the bank's first mobile-first campaign, driving a 15% uptick in app sign-ups"
+            ]
+          },
+          {
+            "role": "Marketing Officer",
+            "company": "Julbrew (Banjul Breweries)",
+            "period": "2018 – 2021",
+            "description": "Ran regional FMCG activation campaigns and managed distributor relationships.",
+            "achievements": [
+              "Coordinated 12 on-ground activation events across the Greater Banjul Area"
+            ]
+          }
+        ],
+        "education": [
+          {
+            "degree": "BSc Business Administration",
+            "institution": "University of The Gambia",
+            "year": "2016",
+            "type": "degree"
+          },
+          {
+            "degree": "Google Ads Certification",
+            "institution": "Google Skillshop",
+            "year": "2022",
+            "type": "certification"
+          }
+        ],
+        "languages": [],
+        "portfolio": [
+          {
+            "title": "Trust Bank \"Bank From Home\" Campaign",
+            "category": "Marketing Campaign",
+            "role": "Campaign Lead",
+            "description": "Led strategy, creative direction, and paid media for a mobile-banking adoption campaign across social and radio.",
+            "technologies": [
+              "Meta Ads",
+              "Google Ads",
+              "Radio",
+              "Influencer Partnerships"
+            ],
+            "url": ""
+          },
+          {
+            "title": "Julbrew Ramadan Activation",
+            "category": "Brand Campaign",
+            "role": "Marketing Officer",
+            "description": "Regional on-ground activation and social push across the Greater Banjul Area during Ramadan.",
+            "technologies": ["Event Activation", "Meta Ads"],
+            "url": ""
+          },
+          {
+            "title": "Q1 Social Growth Report",
+            "category": "Case Study",
+            "role": "Campaign Lead",
+            "description": "Quarterly breakdown of the campaign strategy behind a 40% social reach increase.",
+            "technologies": ["Analytics", "Reporting"],
+            "url": ""
+          }
+        ],
+        "email": "",
+        "phone": "",
+        "link": "",
+        "jobTypes": ["full-time"],
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Banjul",
+          "address": ""
+        },
+        "preferredCountries": [],
+        "preferredCities": [],
+        "relocate": false,
+        "remote": "open",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "GMD 35,000+"
+        },
+        "workEligibility": "",
+        "interests": "",
+        "showContact": false,
+        "status": "published"
+      }
+    },
+    {
+      "id": "omar-ceesay",
+      "data": {
+        "name": "Omar Ceesay",
+        "photo": "",
+        "title": "Full-Stack Developer",
+        "category": "IT & Tech",
+        "experience": "3–5 years",
+        "availability": "Immediately",
+        "summary": "Full-stack developer with strong experience in React, Node.js, and Supabase. Built and deployed multiple production apps for Gambian businesses. Passionate about solving real-world problems with clean, maintainable code.",
+        "skills": [
+          "React",
+          "Node.js",
+          "JavaScript",
+          "Supabase",
+          "PostgreSQL",
+          "REST APIs",
+          "Git"
+        ],
+        "workHistory": [
+          {
+            "role": "Full-Stack Developer",
+            "company": "Freelance",
+            "period": "2021 – Present",
+            "description": "Design, build, and deploy web applications end-to-end for Gambian SMEs and startups.",
+            "achievements": [
+              "Shipped and maintain 6 production apps",
+              "Cut a client's payroll processing time from two days to under an hour"
+            ]
+          },
+          {
+            "role": "Junior Developer",
+            "company": "GamTech Solutions",
+            "period": "2020 – 2021",
+            "description": "Built internal tooling and maintained a Laravel/React inventory system.",
+            "achievements": []
+          }
+        ],
+        "education": [
+          {
+            "degree": "BSc Computer Science",
+            "institution": "University of The Gambia",
+            "year": "2020",
+            "type": "degree"
+          }
+        ],
+        "languages": [],
+        "portfolio": [
+          {
+            "title": "Gambia Market Connect",
+            "category": "Web Development",
+            "role": "Frontend & Backend Developer",
+            "description": "Full-stack marketplace app connecting local farmers to buyers — React front end, Supabase backend, real-time order tracking.",
+            "technologies": ["React", "Supabase", "PostgreSQL", "Tailwind CSS"],
+            "url": ""
+          },
+          {
+            "title": "Payroll Automation Tool",
+            "category": "Web Development",
+            "role": "Full-Stack Developer",
+            "description": "Internal Node.js tool built for a Serrekunda SME that cut monthly payroll processing time from two days to under an hour.",
+            "technologies": ["Node.js", "Express", "MySQL"],
+            "url": ""
+          },
+          {
+            "title": "GamHub Jobs",
+            "category": "Web Development",
+            "role": "Contributing Developer",
+            "description": "Contributed frontend features and bug fixes to a Gambia-focused job marketplace platform.",
+            "technologies": ["HTML", "CSS", "JavaScript", "Supabase"],
+            "url": ""
+          }
+        ],
+        "email": "",
+        "phone": "",
+        "link": "",
+        "jobTypes": ["full-time"],
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Serrekunda",
+          "address": ""
+        },
+        "preferredCountries": [],
+        "preferredCities": [],
+        "relocate": false,
+        "remote": "open",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "GMD 30,000 – 45,000"
+        },
+        "workEligibility": "",
+        "interests": "",
+        "showContact": false,
+        "status": "published"
+      }
+    },
+    {
+      "id": "sample-3",
+      "data": {
+        "name": "Mariama Sanneh",
+        "photo": "",
+        "title": "Finance Officer",
+        "category": "Finance",
+        "experience": "3–5 years",
+        "availability": "2 Weeks",
+        "summary": "Qualified accountant with ACCA Part 2 and 4 years of experience in financial reporting, budgeting, and compliance within the NGO and banking sectors. Highly detail-oriented with strong Excel and Sage proficiency.",
+        "skills": [
+          "ACCA",
+          "Financial Reporting",
+          "Budgeting",
+          "Sage",
+          "Microsoft Excel",
+          "Tax Compliance"
+        ],
+        "workHistory": [
+          {
+            "role": "Finance Officer",
+            "company": "ActionAid The Gambia",
+            "period": "2020 – Present",
+            "description": "Manage monthly financial reporting and donor budget compliance for a portfolio of development programmes.",
+            "achievements": [
+              "Reduced month-end close time from 10 days to 5",
+              "Passed two consecutive donor audits with zero major findings"
+            ]
+          },
+          {
+            "role": "Accounts Assistant",
+            "company": "Standard Chartered Bank Gambia",
+            "period": "2018 – 2020",
+            "description": "Supported branch-level reconciliation and regulatory reporting.",
+            "achievements": []
+          }
+        ],
+        "education": [
+          {
+            "degree": "BSc Accounting",
+            "institution": "Gambia College",
+            "year": "2018",
+            "type": "degree"
+          },
+          {
+            "degree": "ACCA — Part 2",
+            "institution": "Association of Chartered Certified Accountants",
+            "year": "In progress",
+            "type": "certification"
+          }
+        ],
+        "languages": [],
+        "portfolio": [
+          {
+            "title": "Donor Budget Compliance Framework",
+            "category": "Financial Analysis",
+            "role": "Finance Officer",
+            "description": "Built a standardised monthly reporting template used across three donor-funded programmes, cutting reconciliation errors and audit prep time.",
+            "technologies": ["Sage", "Excel", "Donor Reporting Standards"],
+            "url": ""
+          },
+          {
+            "title": "Annual Budget Variance Report — FY2023",
+            "category": "Financial Report",
+            "role": "Finance Officer",
+            "description": "End-of-year variance analysis presented to the country programme board.",
+            "technologies": ["Excel", "Financial Modelling"],
+            "url": ""
+          }
+        ],
+        "email": "",
+        "phone": "",
+        "link": "",
+        "jobTypes": ["full-time"],
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Kairaba Avenue",
+          "address": ""
+        },
+        "preferredCountries": [],
+        "preferredCities": [],
+        "relocate": false,
+        "remote": "open",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "GMD 28,000 – 38,000"
+        },
+        "workEligibility": "",
+        "interests": "",
+        "showContact": false,
+        "status": "published"
+      }
+    },
+    {
+      "id": "sample-4",
+      "data": {
+        "name": "Lamin Touray",
+        "photo": "",
+        "title": "UI/UX Designer",
+        "category": "Design",
+        "experience": "1–3 years",
+        "availability": "Immediately",
+        "summary": "Creative UI/UX designer with a portfolio spanning mobile apps, dashboards, and brand identities for Gambian startups. Proficient in Figma and Adobe XD with a strong eye for detail and user-centred design principles.",
+        "skills": [
+          "Figma",
+          "Adobe XD",
+          "Illustrator",
+          "Photoshop",
+          "Prototyping",
+          "User Research"
+        ],
+        "workHistory": [
+          {
+            "role": "UI/UX Designer",
+            "company": "Freelance",
+            "period": "2021 – Present",
+            "description": "Design brand identities, mobile app UX, and marketing sites for Gambian startups and SMEs.",
+            "achievements": []
+          }
+        ],
+        "education": [
+          {
+            "degree": "HND Graphic Design",
+            "institution": "Management Development Institute",
+            "year": "2021",
+            "type": "degree"
+          }
+        ],
+        "languages": [],
+        "portfolio": [
+          {
+            "title": "QMoney Mobile App — UX Redesign",
+            "category": "UI/UX Design",
+            "role": "UI/UX Designer",
+            "description": "End-to-end UX overhaul of a mobile money app, focused on simplifying transfers for first-time smartphone users.",
+            "technologies": ["Figma", "Prototyping", "User Research"],
+            "url": ""
+          },
+          {
+            "title": "Ndebaan Foods — Brand Identity",
+            "category": "Branding",
+            "role": "Brand Designer",
+            "description": "Full brand identity and packaging design for a Gambian food startup — logo, colour system, and retail packaging.",
+            "technologies": ["Illustrator", "Photoshop"],
+            "url": ""
+          },
+          {
+            "title": "Kololi Beach Resort — Website Concept",
+            "category": "UI/UX Design",
+            "role": "UI Designer",
+            "description": "Landing page concept and visual direction for a boutique hotel, presented as a pitch to win the client contract.",
+            "technologies": ["Figma", "Adobe XD"],
+            "url": ""
+          }
+        ],
+        "email": "",
+        "phone": "",
+        "link": "",
+        "jobTypes": ["full-time"],
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Fajara",
+          "address": ""
+        },
+        "preferredCountries": [],
+        "preferredCities": [],
+        "relocate": false,
+        "remote": "open",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "GMD 22,000 – 32,000"
+        },
+        "workEligibility": "",
+        "interests": "",
+        "showContact": false,
+        "status": "published"
+      }
+    },
+    {
+      "id": "sample-5",
+      "data": {
+        "name": "Isatou Baldeh",
+        "photo": "",
+        "title": "Programme Officer — NGO",
+        "category": "NGO / Development",
+        "experience": "5–10 years",
+        "availability": "Open to Offers",
+        "summary": "Experienced development professional with 6 years managing community projects in gender, health, and youth empowerment across The Gambia. Strong M&E background and excellent donor reporting skills. French speaker.",
+        "skills": [
+          "Project Management",
+          "M&E",
+          "Donor Reporting",
+          "Community Engagement",
+          "French",
+          "English"
+        ],
+        "workHistory": [
+          {
+            "role": "Programme Officer",
+            "company": "UNFPA Gambia",
+            "period": "2019 – Present",
+            "description": "Manage a portfolio of gender and youth empowerment programmes across three regions.",
+            "achievements": [
+              "Scaled a pilot youth programme from 2 to 5 regions",
+              "Delivered donor reports rated \"exemplary\" for two consecutive cycles"
+            ]
+          },
+          {
+            "role": "Project Assistant",
+            "company": "ChildFund The Gambia",
+            "period": "2016 – 2019",
+            "description": "Supported community health outreach and monitoring for child welfare projects.",
+            "achievements": []
+          }
+        ],
+        "education": [
+          {
+            "degree": "MA Development Studies",
+            "institution": "University of London (Distance)",
+            "year": "2019",
+            "type": "degree"
+          },
+          {
+            "degree": "BA Sociology",
+            "institution": "University of The Gambia",
+            "year": "2014",
+            "type": "degree"
+          }
+        ],
+        "languages": [],
+        "portfolio": [
+          {
+            "title": "Regional Youth Empowerment Scale-Up",
+            "category": "Programme Work",
+            "role": "Programme Officer",
+            "description": "Led the scale-up of a youth livelihoods programme from a single-region pilot to five regions, coordinating local partners and donor reporting.",
+            "technologies": [
+              "M&E Frameworks",
+              "Donor Reporting",
+              "Stakeholder Coordination"
+            ],
+            "url": ""
+          },
+          {
+            "title": "Maternal Health Outreach — Impact Case Study",
+            "category": "Impact / Case Study",
+            "role": "Project Assistant",
+            "description": "Case study documenting outcomes of a community health outreach initiative across rural health centres.",
+            "technologies": ["M&E", "Community Engagement"],
+            "url": ""
+          }
+        ],
+        "email": "",
+        "phone": "",
+        "link": "",
+        "jobTypes": ["full-time"],
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Banjul",
+          "address": ""
+        },
+        "preferredCountries": [],
+        "preferredCities": [],
+        "relocate": false,
+        "remote": "open",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "Negotiable"
+        },
+        "workEligibility": "",
+        "interests": "",
+        "showContact": false,
+        "status": "published"
+      }
+    },
+    {
+      "id": "sample-6",
+      "data": {
+        "name": "Yankuba Drammeh",
+        "photo": "",
+        "title": "IT Support Technician",
+        "category": "IT & Tech",
+        "experience": "1–3 years",
+        "availability": "1 Month",
+        "summary": "CompTIA A+ certified technician with hands-on experience in hardware maintenance, network troubleshooting, and helpdesk support. Eager to grow into a systems administration role.",
+        "skills": [
+          "CompTIA A+",
+          "Windows",
+          "Linux",
+          "Networking",
+          "Hardware",
+          "Helpdesk"
+        ],
+        "workHistory": [],
+        "education": [],
+        "languages": [],
+        "portfolio": [],
+        "email": "",
+        "phone": "",
+        "link": "",
+        "jobTypes": ["full-time"],
+        "place": {
+          "country": "GM",
+          "region": "",
+          "city": "Brikama",
+          "address": ""
+        },
+        "preferredCountries": [],
+        "preferredCities": [],
+        "relocate": false,
+        "remote": "open",
+        "pay": {
+          "kind": "undisclosed",
+          "currency": "GMD",
+          "period": "month",
+          "note": "GMD 15,000 – 20,000"
+        },
+        "workEligibility": "",
+        "interests": "",
+        "showContact": false,
+        "status": "published"
+      }
+    }
+  ]
+}

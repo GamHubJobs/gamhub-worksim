@@ -24,7 +24,7 @@ const BY_REGION: Record<Region, string> = {
   asia: 'AF AM AZ BD BT BN KH CN GE HK IN ID JP KZ KG LA MO MY MV MN MM NP KP PK PH SG KR LK TW TJ TH TL TM UZ VN',
   'north-america': 'US CA',
   'latin-america':
-    'MX GT BZ SV HN NI CR PA CU DO HT JM TT BS BB AR BO BR CL CO EC GY PY PE SR UY VE PR',
+    'MX GT BZ SV HN NI CR PA CU DO HT JM TT BS BB AG DM GD KN LC VC AR BO BR CL CO EC GY PY PE SR UY VE PR',
   oceania: 'AU NZ FJ PG WS TO VU SB KI FM MH NR PW TV',
 }
 

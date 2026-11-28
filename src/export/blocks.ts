@@ -18,6 +18,7 @@ import type {
   TicketsContent,
 } from '../persistence/schemas'
 import { getTool } from '../tools/registry'
+import { recruitParagraphs } from '../recruit/describe'
 
 export interface ExportTable {
   title: string
@@ -318,5 +319,10 @@ export function documentBlocks(document: AnyDocument): Block[] {
         ...dataTables(state).map(table),
       ]
     }
+    case 'recruit':
+      return recruitParagraphs(document.content).flatMap(([label, text]) => [
+        { kind: 'heading' as const, level: 2 as const, text: label },
+        { kind: 'paragraph' as const, text },
+      ])
   }
 }

@@ -3,6 +3,7 @@ import { countWords } from '../apps/docs/text'
 import { getTool } from '../tools/registry'
 import { countFilledCells } from '../apps/sheets/model'
 import type { AnyDocument } from '../persistence/schemas'
+import { describeRecruit } from '../recruit/describe'
 
 export function describeContent(document: AnyDocument): string {
   switch (document.kind) {
@@ -29,5 +30,7 @@ export function describeContent(document: AnyDocument): string {
       const slides = document.content.slides.length
       return `${slides} slide${slides === 1 ? '' : 's'}`
     }
+    case 'recruit':
+      return describeRecruit(document.content)
   }
 }

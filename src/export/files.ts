@@ -70,7 +70,8 @@ export function originalFiles(document: AnyDocument): OutputFile[] {
       ]
     }
     case 'doc':
-    case 'slides': {
+    case 'slides':
+    case 'recruit': {
       const blocks = documentBlocks(document)
       return [
         { path: `${title}.html`, data: toHtml(document.title, blocks, FOOTER) },

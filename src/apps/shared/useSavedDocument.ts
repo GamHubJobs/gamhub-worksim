@@ -79,6 +79,7 @@ const NAMES: Record<DocumentKind, string> = {
   tickets: 'ticket queue',
   code: 'project',
   tool: 'file',
+  recruit: 'record',
 }
 
 /**

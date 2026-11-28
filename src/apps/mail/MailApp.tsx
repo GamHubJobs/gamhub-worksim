@@ -47,6 +47,9 @@ interface MailAppProps {
   }) => Promise<SubmissionResult | null>
 }
 
+type WorkFile = Exclude<AnyDocument, { kind: 'recruit' }>
+const isWorkFile = (d: AnyDocument): d is WorkFile => d.kind !== 'recruit'
+
 const KIND_ICONS: Record<Attachment['kind'], IconName> = {
   sheet: 'sheets',
   doc: 'docs',
@@ -397,7 +400,7 @@ function Compose({
       ? `Hi ${recipient.name.split(' ')[0]},\n\nPlease find my work attached.\n\nThanks,\n${firstName(profile.name)}`
       : `Hi ${recipient.name.split(' ')[0]},\n\n`,
   )
-  const [files, setFiles] = useState<AnyDocument[] | null>(null)
+  const [files, setFiles] = useState<WorkFile[] | null>(null)
   const [attached, setAttached] = useState<string[]>(() =>
     progress
       ? [progress.documentId, progress.files?.doc, progress.files?.slides].filter(
@@ -428,7 +431,8 @@ ${replyTo.body}`,
   useEffect(() => {
     let active = true
     void listDocuments().then((all) => {
-      if (active) setFiles(all.filter(visibleTo(profile.id)))
+      // GamHub Jobs records are the player's own, not work to send.
+      if (active) setFiles(all.filter(visibleTo(profile.id)).filter(isWorkFile))
     })
     return () => {
       active = false
